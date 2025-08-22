@@ -1,0 +1,1027 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header-up{
+    width: 100%;
+    height: 40px;
+    padding:10px;
+    border-bottom: 2px solid rgb(3, 3, 80);
+}
+.ul-1{
+    float: left;
+    margin-left: 5%;
+}
+.ul-2{
+    float: right;
+    margin-right: 6%;
+}
+.ul-1 li , .ul-2 li {
+    display: inline;
+    margin-left: 13px;
+}
+.ul-1 li a , .ul-2 li a{
+text-decoration: none;
+color: rgb(3, 3, 80);
+text-transform: capitalize;
+position: relative;
+padding: 5px 10px;
+text-align: center;
+font-family: sans-serif;
+}
+.ul-2 li a::after ,.ul-1 li a::after{
+    position: absolute;
+content: " ";
+width: 3px;
+height: 0;
+bottom: 0;
+left: 0;
+right: 20px;
+background-color:rgb(233, 5, 157);
+
+}
+.ul-2 li a:hover::after , .ul-1 li a:hover::after{
+    width: 3px;
+    height: 100%;
+    transition: 0.5s;
+}
+.ul-2 li a::before ,.ul-1 li a::before {
+    position: absolute;
+content: " ";
+width: 3px;
+height: 0;
+top: 0;
+right:0;
+background-color: rgb(233, 5, 157);
+
+}
+.ul-2 li a:hover::before , .ul-1 li a:hover::before{
+    width: 3px;
+    height: 100%;
+    transition: 0.5s;
+}
+.ul-2 i:hover{
+    transform: rotateY(180deg);
+    color:rgb(233, 5, 157) ;
+}
+.header-down{
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    padding: 10px;
+
+}
+.title i{
+ width: 50px; 
+ height: 50px;
+ border-radius: 50%; 
+ text-align: center;
+    color: white;
+    font-size: 40px;
+    background-color: rgb(233, 5, 157);
+    line-height: 50px;
+}
+.title h2{
+    display: inline;
+    color:rgb(3, 3, 80) ;
+    font-size: 35px;
+}
+.title h2 span{
+    color: gray;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.ul-3 li , .ul-4 li{
+   display: inline;
+   margin-left: 10px;
+   position: relative;
+   padding: 13px 0px;
+}
+.ul-3 li a , .ul-4 li a{
+text-decoration: none;
+color: rgb(3, 3, 80);
+position: relative;
+padding: 10px 10px;
+text-transform: capitalize;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ } 
+.icons{
+    text-align: center;
+    padding: 15px 5px;
+}
+.list{
+    padding: 15px 5px;
+}
+
+.title , .icons{
+    padding-left: 20%;
+}
+.ul-3 li a:hover, .ul-4 li a:hover{
+    color:rgb(233, 5, 157) ;
+}
+.link-2::after{
+    position: absolute;
+content: " ";
+width: 3px;
+height: 0;
+bottom: 0;
+left: 0;
+right: 20px;
+background-color:rgb(233, 5, 157);
+
+}
+.link-2:hover::after{
+    width: 3px;
+    height: 100%;
+    transition: 0.5s;
+}
+.link-2::before {
+    position: absolute;
+content: " ";
+width: 3px;
+height: 0;
+bottom: 0;
+right:0;
+background-color: rgb(233, 5, 157);
+
+}
+.link-2:hover::before{
+    width: 3px;
+    height: 100%;
+    transition: 0.5s;
+}
+.ul-3 li::after {
+    position: absolute;
+content: " ";
+width: 0;
+height: 3px;
+top: 0;
+left:0;
+background-color: rgb(233, 5, 157);
+
+}
+.ul-3 li:hover::after{
+    width: 100%;
+    height: 3px;
+    transition: 0.5s;
+}
+.ul-3 li::before {
+    position: absolute;
+content: " ";
+width: 0;
+height: 3px;
+bottom: 0;
+left:0;
+background-color: rgb(233, 5, 157);
+
+}
+.ul-3 li:hover::before{
+    width: 100%;
+    height: 3px;
+    transition: 0.5s;
+}
+.notification{
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color:rgb(233, 5, 157) ;
+    font-size: 16px;
+    color: white;
+    position: absolute;
+    left: 12px;
+    top: -5px;
+}
+.not{
+    position: relative;
+}
+.not:hover .notification{
+top: -8;
+}
+.pages-list{
+    display: flex;
+    width: 350px;
+    position: absolute;
+    border: 1px solid gray;
+    line-height:20px;
+    left: -150px;
+top: 45px;
+visibility: hidden;
+}
+.pages{
+    position: relative;
+}
+.list-h4{
+    color: rgb(3, 3, 80);
+    text-decoration: underline dotted;
+    text-underline-offset: 10px;
+    margin: 5px 5px;
+    font-size: 18px;
+}
+.pages-list a{
+    display: block;
+}
+ .pages-list div{
+    flex-basis: 50%;
+    background-color: white;
+   
+} 
+
+.pages:hover .pages-list{
+    visibility: visible;
+}
+.main-line{
+    width: 100%;
+    height: 40px;
+    background-color: rgb(3, 3, 80);
+color: white;
+text-align: center;
+padding-top: 10px;
+}
+.main-line span a{
+    color: pink;
+}
+.main-line span a:hover{
+letter-spacing: 2px;
+}
+.main-container{
+    width: 100%;
+    height: 90vh;
+    background-image: url(../images/WhatsApp\ Image\ 2025-08-14\ at\ 11.18.24\ PM.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+.main-intro{
+    width: 30%;
+    margin-top: 200px;
+    margin-left: 20%;
+    text-align: center;
+    padding: 5px;
+}
+.main-tit1{
+    /* font-family: sans-serif; */
+    font-size: 30px;
+    color:rgb(233, 5, 157) ;
+    font-family: "Playwrite AU NSW", cursive;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.main-tit2{
+    font-size: 30px;
+    color:rgb(3, 3, 80) ;
+    margin: 10px 0;
+}
+.main-intro p{
+    font-size: 18px;
+    color:rgb(3, 3, 80) ;
+}
+.main-intro button{
+    background-color:rgb(3, 3, 80) ;
+    border: none;
+    color: white;
+    padding: 10px;
+    margin-top: 15px;
+}
+.main-intro button:hover{
+    background-color: rgb(245, 208, 214);
+    color: rgb(233, 5, 157);
+    border:1px solid rgb(233, 5, 157) ;
+    scale: 1.2;
+    transition: 0.5s;
+}
+.fashion-container{
+    width: 90%;
+    height: 100vh;
+    margin: auto;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.fashion-item{
+    flex-basis: 30%;
+    height: 75%;
+    overflow: hidden;
+}
+.fashion-item1{
+    background-image: url(../images/تنزيل\ \(35\).jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.fashion-item2{
+    background-image: url(../images/تنزيل\ \(10\).jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.fashion-item3{
+    background-image: url(../images/بوكس\ رجالي\ فخم.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.fahion-info{
+    width:100%;
+    height: 30%;
+    transform: translateY(330px);
+    background: -webkit-linear-gradient(bottom, rgba(0, 0, 0, 1),rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.1) );
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    padding-top: 15%;
+
+}
+.fahion-info a{
+    color: white;
+    text-decoration: none;
+font-size: 16px;
+}
+.fahion-info button{
+    background-color:rgba(0, 0, 0, 0);
+    padding: 5px;
+    border: none;
+    border-bottom:2px solid white;
+    margin-top: 28px;
+}
+.fahion-info button:hover{
+letter-spacing: 2px;
+}
+.fashion-item:hover{
+    scale: 1.07;
+    transition: 1s;
+}
+.fashion-item:hover .fahion-info{
+    padding-top: 2px;
+    transition: 1s;
+}
+.trend-container{
+    width: 90%;
+    height: 90vh;
+    margin: auto;
+    position: relative;
+}
+.trend-title{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgb(3, 3, 80) ;
+  
+}
+.trend-list{
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+}
+.trend-list a{
+    text-decoration: none;
+    font-size: 25px;
+    color: rgb(3, 3, 80);
+}
+.gifts{
+    border-bottom: 5px solid rgb(233, 5, 157) ;
+    padding-bottom: 12px;
+    color: rgb(233, 5, 157);
+}
+.trend-title h2{
+    color:rgb(3, 3, 80) ;
+    font-size: 25px;
+}
+.gifts span{
+    color: rgb(233, 5, 157);
+}
+.left-arrow{
+    position: absolute;
+    font-size: 30px;
+    top: 45%;
+    left: -25px;
+    color:rgba(3, 3, 80, 0.5) ;
+}
+.right-arrow{
+    position: absolute;
+    font-size: 30px;
+    top: 45%;
+    right: -25px;
+    color:rgba(3, 3, 80, 0.5) ;
+}
+.left-arrow:hover, .right-arrow:hover {
+color: rgba(3, 3, 80, 1);
+}
+.trend-parent{
+    width: 100%;
+    height: 80%;
+    padding-top: 4%;
+    display: flex;
+    justify-content: space-between;
+}
+.trend-items{
+    flex-basis: 23%;
+    height: 95%;
+    position: relative;
+    perspective: 500px;
+}
+.trend-picture{
+    width: 100%;
+    height: 80%;
+    position:absolute;
+    background-size: cover;
+    background-position:center ;
+}
+.trend-picture1{
+    background-image: url(../images/تنزيل\ \(18\).jpeg);
+}
+.trend-picture2{
+    background-image: url(../images/اطقم\ كارتير\ رجالية.jpeg);
+}
+.trend-picture3{
+    background-image: url(../images/تنزيل\ \(9\).jpeg);
+}
+.trend-picture4{
+    background-image: url(../images/نظارات\ جميلة\ ❤️😘.jpeg);
+}
+.front-img{
+    z-index: 1;
+    background-image: url(../images/Last\ chance!\ Don\'t\ miss\ out\ on\ our\ 10%\ discount\ ending\ tomorrow_\ Act\ fast!.jpeg);
+    background-size: cover;
+    background-position:center ;
+    backface-visibility: hidden;
+    position: absolute;
+    transform: rotateY(180deg);
+   transform-style: preserve-3d;
+    width: 100%;
+    height: 80%;
+    transition: 1s;
+}
+.trend-items:hover .front-img{
+transform: rotateY(0deg);
+
+}
+.trend-icons{
+    position: absolute;
+    z-index: 2;
+    width: 120;
+    height: 40px;
+    top: 55%;
+    left: 30%;
+    background-color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    visibility: hidden;
+    transform: translateY(5px);
+    opacity: 0;
+    transition: 1s;
+}
+.trend-items:hover .trend-icons{
+    visibility: visible;
+    transform: translateY(0px);
+    opacity: 1;
+}
+.trend-icons a{
+    width: 40px;
+    height: 100%;
+    color: rgb(233, 5, 157);
+    font-size: 25px;
+    
+}
+.trend-icons a i{
+    line-height: 35px;
+}
+.trend-icons a:hover{
+    background-color:rgb(233, 5, 157) ;
+    color: white;
+    transition: 1s;
+}
+.trend-info{
+    width: 100%;
+    height:20% ;
+    position: absolute;
+    top: 80%;
+}
+.trend-items h2 a{
+text-decoration: none;
+color: rgb(3, 3, 80);
+}
+.trend-items h2 a:hover{
+    color:rgb(233, 5, 157);
+    }
+.trend-items p{
+    color: rgb(17, 17, 102);
+    font-size: 18px;
+}
+.trend-items p span{
+    text-decoration: line-through;
+    margin-left: 5px;
+}
+.trend-items h2,.trend-items p{
+    text-align: center;
+    margin-top: 10px;
+}
+.customer-container{
+    margin: 20vh 0;
+    height:60vh;
+    background-color: rgb(248, 222, 226);
+position: relative;
+border-bottom: 1px solid rgb(3, 3, 80) ;
+border-top: 1px solid rgb(3, 3, 80);
+}
+.culeft-arrow{
+    position: absolute;
+    top: 50%;
+    left: 15%;
+    font-size: 30px;
+    color: rgba(3, 3, 80, 0.5);
+}
+.curight-arrow{
+    position: absolute;
+    top: 50%;
+    right: 15%;
+    font-size: 30px;
+    color: rgba(3, 3, 80, 0.5);
+}
+.culeft-arrow:hover, .curight-arrow:hover {
+    color: rgba(3, 3, 80, 1);
+    }
+.customer-parent{
+    width: 50%;
+    margin: auto;
+    position: relative;
+    /* text-align: center; */
+    padding: 40px;
+}
+.customer-parent p{
+    margin: 40px 0;
+    font-size: 25px;
+    text-transform: capitalize;
+    color:rgba(3, 3, 80, 0.7) ;
+    text-align: center;
+    font-family:sans-serif;
+    line-height: 35px;
+}
+.customer-parent h2{
+    font-size: 35px;
+    font-family:sans-serif;
+    text-transform: capitalize;
+    color:rgb(3, 3, 80) ;
+    text-align: center;
+}
+.customer-info{
+    display: flex;
+    width: 245px;
+    justify-content: space-between;
+    
+    margin: auto;
+    
+}
+.cust-name{
+    color:rgb(3, 3, 80) ;
+    font-family:sans-serif;
+    font-size: 16px;
+    line-height: 25px;
+    padding-top: 10px;
+}
+.cust-name h4{
+    color:rgba(3, 3, 80, 0.7) ;
+}
+.customer-info img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+.like-container{
+    width: 90%;
+    height: 90vh;
+    margin: auto;
+    /* position: relative; */
+}
+.like-title{
+    text-align: center;
+    color:rgb(3, 3, 80) ;
+    font-size: 35px;
+    font-family: sans-serif;
+    margin-bottom: 35px;
+}
+.lileft-arrow{
+    position: absolute;
+    font-size: 30px;
+    top: 45%;
+    left: -25px;
+    color:rgba(3, 3, 80, 0.5) ;
+}
+.liright-arrow{
+    position: absolute;
+    font-size: 30px;
+    top: 45%;
+    right: -25px;
+    color:rgba(3, 3, 80, 0.5) ;
+}
+.lileft-arrow:hover, .liright-arrow:hover {
+    color: rgba(3, 3, 80, 1);
+    }
+    .like-parent{
+        width: 100%;
+        height: 80%;
+        display: flex;
+        justify-content: space-between;
+    }
+    .like-item{
+        flex-basis: 23%;
+        height: 95%;
+        /* perspective: 500px; */
+        position: relative;
+        overflow: hidden;
+    }
+    .like-picture{
+        width: 100%;
+        height: 80%;
+        position:relative;
+        background-image: url(../images/Carlos\ Alberto.jpeg);
+        background-size: cover;
+        background-position:center ;
+       
+    }
+    .like-item::after{
+        position: absolute;
+        content: " ";
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 80%;
+        transform: translateY(-100%);
+        background-image: url(../images/تنزيل\ \(5\).jpeg);
+        background-size: cover;
+        background-position:center ;
+        opacity:0.5;
+        transition: 1s;
+    }
+    .like-item:hover::after{
+        transform: translateY(0);
+        opacity: 1;
+        transition: 1s;
+    }
+    .like-picture1{
+        background-image: url(../images/ستيتش.jpeg);
+    }
+    .like-picture2{
+        background-image: url(../images/تنزيل\ \(33\).jpeg);
+    }
+    .like-picture3{
+        background-image: url(../images/موضة\ الساعات\ الصغيرة\ النساء\ الفاخرة\ حجر\ الراين\ زهرة\ سوار\ الفولاذ\ المقاوم\ للصدأ\ حزام\ الساعات\ فستان\ ساعة\ الإناث\ relogio\ feminino.jpeg);
+    }
+    .like-picture4{
+        background-image: url(../images/🎉¡Acepta\ mi\ invitación\ y\ obtén\ 3\ obsequios!🎉.jpeg);
+    }
+    .like-icons{
+        position: absolute;
+        z-index: 2;
+        width: 120;
+        height: 40px;
+        top: 55%;
+        left: 30%;
+        background-color: white;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        visibility: hidden;
+        transform: translateY(5px);
+        opacity: 0;
+        transition: 1s;
+    }
+    .like-item:hover .like-icons{
+        visibility: visible;
+        transform: translateY(0px);
+        opacity: 1;
+    }
+    .like-icons a{
+        width: 40px;
+        height: 100%;
+        color: rgb(233, 5, 157);
+        font-size: 25px;
+        
+    }
+    .like-icons a i{
+        line-height: 35px;
+    }
+    .like-icons a:hover{
+        background-color:rgb(233, 5, 157) ;
+        color: white;
+        transition: 1s;
+    }
+    .like-info{
+        width: 100%;
+        height:20% ;
+        position: absolute;
+        top: 80%;
+    }
+    .like-item h2 a{
+    text-decoration: none;
+    color: rgb(3, 3, 80);
+    }
+    .like-item h2 a:hover{
+        color:rgb(233, 5, 157);
+        }
+    .like-item p{
+        color: rgb(17, 17, 102);
+        font-size: 18px;
+    }
+    .like-item p span{
+        text-decoration: line-through;
+        margin-left: 5px;
+    }
+    .like-item h2,.like-item p{
+        text-align: center;
+        margin-top: 10px;
+    }
+    .news-container{
+        width: 100%;
+        background-color: rgb(248, 222, 226); 
+        padding-top: 10px;
+        border-bottom: 1px solid  rgb(3, 3, 80);
+        border-top:1px solid  rgb(3, 3, 80) ;
+    }
+    .news-title{
+        text-align: center;
+        color:rgb(3, 3, 80) ;
+        font-size: 35px;
+        font-family: sans-serif;
+        margin-bottom: 30px;
+    }
+    .news-parent{
+        width: 90%;
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+
+    }
+    .news-item{
+        flex-basis: 30%;
+    }
+    .news-item img{
+        width: 100%;
+        height: 60%;
+       
+    }
+    .news-item img:hover{
+        transform: scale(1.04);
+        transition: 0.5s;
+    }
+    .news-item h4{
+        color:rgba(3, 3, 80, 0.7) ;
+        font-size: 14px;
+        font-family: sans-serif;
+        margin: 15px 0;
+    }
+    
+    .news-item p{
+        margin: 15px 0;
+    }
+    .news-p1 a{
+text-decoration: none;
+font-family: sans-serif;
+color:rgb(3, 3, 80) ;
+font-size: 25px;
+    }
+    .news-item:hover .news-p1 a{
+        color:rgb(233, 5, 157) ;
+    }
+    .news-p2{
+        color:rgba(3, 3, 80, 0.9) ;
+        font-size: 14px;
+        font-family: sans-serif;
+        text-transform: capitalize;
+    }
+    .news-item button{
+       
+        font-size: 20px;
+        font-family: sans-serif;
+        margin-top: 10px;
+        border: none;
+        background-color: rgba(255, 255, 255,0);
+        
+    }
+    .news-item button a{
+        color:rgb(3, 3, 80) ;
+    }
+    .news-item button:hover{
+        transform: scale(1.04);
+        transition: 0.5s;
+    }
+    .icon-container{
+        width: 100%;
+        height: 40vh;
+        padding: 45px 0px;
+    }
+    .icon-parent{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        margin: auto;
+    }
+    .icon-item{
+        flex-basis: 20%;
+    }
+    .icon{
+        height: 60px;
+        width: 60px;
+        position: relative;
+        margin: auto;
+        padding: 5px;
+        overflow: hidden;
+       
+    }
+    .icona1{
+        font-size: 40px;
+        color: rgb(3, 3, 80);
+        position: absolute;
+        z-index: 1;
+        top: 60px;
+        transition: 0.1s;
+    }
+    .icona2{
+        font-size: 40px;
+        color: gray;
+        position: absolute;
+        transition: 0.1s;
+    }
+    .icon:hover .icona1{
+        transform: translateY(-55px);
+        
+    }
+    .icon:hover .icona2{
+        transform: translateY(-60px);
+        }
+.icon-item h3{
+    margin: 10 0px;
+    color:rgb(3, 3, 80) ;
+    font-family: sans-serif ;
+    text-align: center;
+}
+.icon-item p{
+    margin: 10 0px;
+    color:rgba(3, 3, 80, 0.9) ;
+    font-family: sans-serif ;
+    text-align: center;
+}
+.subscrib-container{
+    width: 100%;
+    height: 85vh;
+    background-color:rgb(3, 3, 80) ;
+}
+.subscrib-parent{
+    width:90%;
+    height: 100%;
+    margin: auto;
+    display: grid;
+    grid-template-rows: 1.5fr 4fr 1fr ;
+}
+.row{
+width: 100%;
+}
+.row-1{
+   display:grid;
+   grid-template-columns: 2.5fr 4fr 1.5fr;
+   grid-column-gap: 3%;
+
+}
+.row1-part{
+    padding-top: 30px;
+    
+}
+
+.row1-part1 h2{
+    color: white;
+    font-family:  sans-serif;
+    font-size: 25px;
+
+}
+.row1-part1 p{
+    color: white;
+    font-family:  sans-serif;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.row1-part2 input{
+    height: 60%;
+    background-color: white;
+    font-size: 18px;
+}
+.row1-part2{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-column-gap: 20px;
+}
+.row1-part2 button{
+    height: 60%;
+    background-color: rgb(233, 5, 157);
+    border: none;
+}
+.row1-part2 button a{
+    color:white ;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+.row1-part2 button:hover{
+    transform: scale(1.1);
+}
+
+.row1-part3 a{
+    color:rgb(177, 177, 247);
+    font-size: 25px;
+    margin-left: 10px;
+   
+}
+.row1-part3{
+    padding-top: 40px;
+}
+.row1-part3 a:hover{
+    color: white;
+}
+.row-2{
+    display: flex;
+flex-direction: row;
+align-content: flex-start;
+border-bottom: 1px solid white;
+border-top: 1px solid white;
+padding-top: 10px;
+
+}
+.row-2 div{
+    flex-basis: 20%;
+    height: 100%;
+    padding-top: 15px;
+}
+
+.title-2 i{
+    width: 55px; 
+    height: 55px;
+    border-radius: 50%; 
+    text-align: center;
+       color: white;
+       font-size: 40px;
+       background-color: rgb(233, 5, 157);
+       line-height: 55px;
+   }
+   .title-2 h2{
+       display: inline;
+       color:white;
+       font-size: 25px;
+   }
+   .title-2 h2 span{
+       color: gray;
+       font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   }
+   .table{
+       padding: 5px;
+   }
+   .table ul{
+list-style-type: none;
+   }
+   .table li a{
+       color: rgb(187, 185, 181);
+       font-size: 18px;
+       text-decoration: none;
+       font-family:  sans-serif;
+   }
+   .toot:hover{
+font-size: 19px;
+text-decoration: underline;
+   }
+   table li a:hover{
+       font-size: 16px;
+       text-decoration: underline;
+   }
+   .table li{
+       margin-top: 15px;
+   }
+   .table h2{
+       color: white;
+       font-family:  sans-serif;
+   }
+   .row-3 p{
+       color: white;
+       text-align: center;
+       font-family:sans-serif ;
+       font-size: 18px;
+   }
+   .row-3 p a{
+    color: rgb(233, 5, 157);
+    text-decoration: none;
+   }
+   .row-3 p a:hover {
+       letter-spacing: 1px;
+   }
+       
+   
+   .row-3 p i{
+       animation-name: change-color;
+       animation-duration: 0.5s;
+       animation-iteration-count: infinite;
+   }
+   @keyframes change-color{
+       0%{
+           color: white;
+       }
+       100%{
+           color:rgb(233, 5, 157) ;
+       }
+   }
